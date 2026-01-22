@@ -1,0 +1,7 @@
+{
+  "app_stack_name": "untitled-appStack-1514c3cb",
+  "iac_type": "Terraform",
+  "provider": "aws",
+  "multi_env": false,
+  "exporter": "terraform"
+}
